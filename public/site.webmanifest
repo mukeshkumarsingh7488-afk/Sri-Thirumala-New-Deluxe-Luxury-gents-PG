@@ -1,0 +1,19 @@
+{
+  "name": "Sri Thirumala New Deluxe Luxury Gents PG",
+  "short_name": "Sri Thirumala PG",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#090604",
+  "background_color": "#090604",
+  "display": "standalone"
+}
